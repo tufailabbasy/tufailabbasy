@@ -1,6 +1,6 @@
 # Hi, I'm Tufail 👋
 
-**Founder & Full-Stack Builder @ SMBify** — building local SEO SaaS platforms, AI-assisted automation systems, edge web apps, and business intelligence tools.
+**Founder & Full-Stack Builder @ [SMBify](https://smbify.net)** — building local SEO SaaS platforms, AI-assisted automation systems, edge web apps, and business intelligence tools.
 
 ---
 
@@ -22,13 +22,16 @@
 
 ### 📌 Featured Work
 - **[SMBifyOS](https://github.com/tufailabbasy/smbifyos)** — Unified local-SEO, lead intelligence, auditing, and outreach operating system.
-- **SMBify Ecosystem** — Multi-tenant local SEO SaaS, rank-and-rent site control panels, client portals, and desktop business intelligence tools.
+- **[SMBify Ecosystem](https://smbify.net)** — Multi-tenant local SEO SaaS, rank-and-rent site control panels, client portals, and desktop business intelligence tools.
 - **[SMBify Image Enhancer](https://github.com/tufailabbasy/smbify-image-enhancer)** — Lightweight, zero-dependency Node.js image utility.
 - **District Paharpur** — Bilingual (Urdu & English) local directory and community platform powered by Cloudflare Workers.
 
 ---
 
 ### 🌐 Connect
-- **Website:** [tufailabbas.com](https://tufailabbas.com)
-- **LinkedIn:** [linkedin.com/in/tufailabbasy](https://linkedin.com/in/tufailabbasy)
-- **Email:** muhammadtufailabbasy@gmail.com
+- **Website:** [smbpreneuer.me](https://smbpreneuer.me)
+- **Company:** [smbify.net](https://smbify.net)
+- **Email:** tufail@smbify.net
+- **LinkedIn:** [linkedin.com/in/smbpreneuer](https://linkedin.com/in/smbpreneuer)
+- **Facebook:** [facebook.com/smbpreneuer](https://facebook.com/smbpreneuer)
+- **Instagram:** [instagram.com/smbpreneuer](https://instagram.com/smbpreneuer)
